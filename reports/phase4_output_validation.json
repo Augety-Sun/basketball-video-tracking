@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "decoded_output_frames": 18156,
+  "all_masks_verified": true,
+  "all_tracks_verified": true,
+  "trajectory_rows": 163404,
+  "output_pts_match_source": true,
+  "note": "File/PTS consistency verification; not tracking accuracy evaluation."
+}

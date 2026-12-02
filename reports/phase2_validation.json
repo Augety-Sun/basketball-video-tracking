@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "full_source_frames": 18156,
+  "all_exported_jpegs_verified": true,
+  "first_png_matches_source_decode": true,
+  "original_frame_rate_retained": true,
+  "format_checks": {
+    "mp4": {
+      "status": "PASS",
+      "frames": 5,
+      "timestamps": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "codec": "mpeg4"
+    },
+    "avi": {
+      "status": "PASS",
+      "frames": 5,
+      "timestamps": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "codec": "mpeg4"
+    },
+    "mov": {
+      "status": "PASS",
+      "frames": 5,
+      "timestamps": [
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "codec": "mpeg4"
+    }
+  },
+  "fixture_note": "5 actual source frames re-encoded only for format compatibility checks; production processing uses full original video"
+}

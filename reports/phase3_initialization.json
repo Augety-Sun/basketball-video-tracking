@@ -1,0 +1,141 @@
+{
+  "phase": 3,
+  "model": "SAM2.1 Hiera Large",
+  "source_frame_index": 0,
+  "review_status": "PENDING_USER_REVIEW",
+  "device": "NVIDIA A800-SXM4-80GB",
+  "elapsed_seconds": 3.3317685052752495,
+  "peak_allocated_mib": 1643.50634765625,
+  "status": "INFERENCE_PASS_REVIEW_PENDING",
+  "objects": [
+    {
+      "object_id": 1,
+      "mask_pixels": 4111,
+      "mask_bbox": [
+        75,
+        248,
+        136,
+        387
+      ],
+      "center_xy": [
+        100.13135490148382,
+        313.18730235952324
+      ]
+    },
+    {
+      "object_id": 2,
+      "mask_pixels": 2749,
+      "mask_bbox": [
+        155,
+        250,
+        189,
+        369
+      ],
+      "center_xy": [
+        172.62786467806475,
+        306.1716987995635
+      ]
+    },
+    {
+      "object_id": 3,
+      "mask_pixels": 1713,
+      "mask_bbox": [
+        186,
+        272,
+        219,
+        358
+      ],
+      "center_xy": [
+        201.73671920607123,
+        311.23000583771164
+      ]
+    },
+    {
+      "object_id": 4,
+      "mask_pixels": 2697,
+      "mask_bbox": [
+        281,
+        263,
+        338,
+        368
+      ],
+      "center_xy": [
+        315.68780126065997,
+        316.6077122728958
+      ]
+    },
+    {
+      "object_id": 5,
+      "mask_pixels": 2932,
+      "mask_bbox": [
+        384,
+        268,
+        440,
+        379
+      ],
+      "center_xy": [
+        414.93281036834924,
+        322.64222373806274
+      ]
+    },
+    {
+      "object_id": 6,
+      "mask_pixels": 7053,
+      "mask_bbox": [
+        506,
+        252,
+        572,
+        438
+      ],
+      "center_xy": [
+        539.7844888699844,
+        339.3075287111867
+      ]
+    },
+    {
+      "object_id": 7,
+      "mask_pixels": 2345,
+      "mask_bbox": [
+        608,
+        280,
+        667,
+        375
+      ],
+      "center_xy": [
+        629.7245202558636,
+        328.23070362473345
+      ]
+    }
+  ],
+  "pairwise_mask_overlap": [
+    {
+      "ids": [
+        2,
+        3
+      ],
+      "intersection_pixels": 5,
+      "iou": 0.001121830827911151
+    }
+  ],
+  "limitation": "Draft prompts, not human ground truth. No temporal identity stability evaluation.",
+  "unresolved_regions": [
+    {
+      "bbox": [
+        0,
+        253,
+        79,
+        363
+      ],
+      "reason": "最左侧截断/靠近边线人物，是否参与比赛需人工确认，暂未分配身份"
+    },
+    {
+      "bbox": [
+        111,
+        263,
+        151,
+        361
+      ],
+      "reason": "白色7号后方疑似另一人物，严重遮挡，需确认是否新增身份"
+    }
+  ]
+}

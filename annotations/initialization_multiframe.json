@@ -1,0 +1,367 @@
+{
+  "schema_version": 2,
+  "source_video": "1129视频.mp4",
+  "source_sha256": "5a0a5d6c72b78d0b8c74272c4a278bb47b72a689c81322d7894a8be84fc7d727",
+  "image_width": 960,
+  "image_height": 544,
+  "coordinate_format": "xyxy_pixels",
+  "scope": "full_original_video",
+  "review_status": "USER_ACCEPTED_INITIALIZATION_NOT_EVALUATION_GROUND_TRUTH",
+  "selected_inspection_seconds": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    15,
+    20,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    210,
+    270,
+    330,
+    390,
+    450,
+    510,
+    570,
+    630,
+    690,
+    750,
+    810,
+    870
+  ],
+  "objects": [
+    {
+      "object_id": 1,
+      "description": "左侧白色7号球衣",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            74,
+            246,
+            145,
+            384
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 600,
+          "bbox": [
+            204,
+            233,
+            269,
+            438
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000600_id01.png",
+          "phase4_prompt_method": "fixed_prevalidated_SAM_image_mask_at_frame600"
+        }
+      ]
+    },
+    {
+      "object_id": 2,
+      "description": "左侧中间白色球衣、深色花纹短裤",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            151,
+            246,
+            196,
+            375
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 600,
+          "bbox": [
+            548,
+            255,
+            609,
+            386
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000600_id02.png",
+          "phase4_prompt_method": "fixed_prevalidated_SAM_image_mask_at_frame600"
+        }
+      ]
+    },
+    {
+      "object_id": 3,
+      "description": "ID2右后方黑色球衣，部分遮挡",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            178,
+            268,
+            224,
+            365
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 30,
+          "bbox": [
+            290,
+            265,
+            334,
+            366
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "video_prompt_validation": "SAM_image_mask_reprompt_after_empty_video_box",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000030_id03.png"
+        },
+        {
+          "frame_index": 600,
+          "bbox": [
+            321,
+            268,
+            365,
+            368
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000600_id03.png",
+          "phase4_prompt_method": "fixed_prevalidated_SAM_image_mask_at_frame600"
+        }
+      ]
+    },
+    {
+      "object_id": 4,
+      "description": "中间偏左黑色短袖、粉色球鞋",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            278,
+            259,
+            346,
+            374
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 60,
+          "bbox": [
+            407,
+            265,
+            445,
+            375
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "video_prompt_validation": "SAM_image_mask_reprompt_after_empty_video_box",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000060_id04.png"
+        }
+      ]
+    },
+    {
+      "object_id": 5,
+      "description": "中间黑色背心、黄色球鞋",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            381,
+            263,
+            446,
+            384
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 60,
+          "bbox": [
+            288,
+            277,
+            385,
+            384
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "video_prompt_validation": "box"
+        }
+      ]
+    },
+    {
+      "object_id": 6,
+      "description": "前景白色22号球衣、绿色短裤",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            502,
+            245,
+            580,
+            444
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 600,
+          "bbox": [
+            16,
+            240,
+            95,
+            411
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000600_id06.png",
+          "phase4_prompt_method": "fixed_prevalidated_SAM_image_mask_at_frame600"
+        }
+      ]
+    },
+    {
+      "object_id": 7,
+      "description": "右侧白色球衣、深色短裤",
+      "observations": [
+        {
+          "frame_index": 0,
+          "bbox": [
+            603,
+            278,
+            673,
+            385
+          ],
+          "origin": "assistant_visual_initialization",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 60,
+          "bbox": [
+            374,
+            253,
+            424,
+            379
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "evidence": "temporal neighborhood and jersey/shorts/shoes; provisional, not human GT",
+          "video_prompt_validation": "box"
+        }
+      ]
+    },
+    {
+      "object_id": 8,
+      "description": "深蓝色背心、黑短裤、浅色鞋；首帧白7号身后遮挡，随后清晰可见",
+      "observations": [
+        {
+          "frame_index": 30,
+          "bbox": [
+            175,
+            262,
+            208,
+            367
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 60,
+          "bbox": [
+            246,
+            268,
+            287,
+            367
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 600,
+          "bbox": [
+            151,
+            261,
+            194,
+            375
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "mask_reprompt_file": "assets/initialization_masks/mask_f000600_id08.png",
+          "phase4_prompt_method": "fixed_prevalidated_SAM_image_mask_at_frame600"
+        }
+      ]
+    },
+    {
+      "object_id": 9,
+      "description": "黑色USA字样球衣、浅色短裤；篮下遮挡后清晰出现",
+      "observations": [
+        {
+          "frame_index": 30,
+          "bbox": [
+            489,
+            269,
+            538,
+            380
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "video_prompt_validation": "box"
+        },
+        {
+          "frame_index": 60,
+          "bbox": [
+            438,
+            263,
+            503,
+            399
+          ],
+          "origin": "assistant_multiframe_visual_merge",
+          "video_prompt_validation": "box"
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "description": "灰色上衣蓝袖、黑短裤场上工作人员/裁判",
+      "status": "excluded_from_player_roster"
+    },
+    {
+      "description": "靠墙坐着及边线驻留人员",
+      "status": "excluded_unless_later_playing_evidence"
+    }
+  ],
+  "unresolved": [
+    {
+      "description": "最左边白色上衣人员与后续人员是否参加比赛尚不确定，未强行合并",
+      "status": "unresolved_role"
+    },
+    {
+      "description": "36个时刻抽样不证明全片球员名册穷尽；未确认新人物保留局部候选，不能直接复用已有ID",
+      "status": "roster_completeness_unverified"
+    }
+  ],
+  "notes": [
+    "ID1-7沿用原草稿编号，新增遮挡球员ID8/9。",
+    "不是DINO关联结果；Phase5尚未执行。",
+    "多帧框为可审核初始化草稿，不是评估真值。后续实验必须共享同一版提示。",
+    "不同帧给同一人重复提示始终复用object_id；新增身份可从清晰出现帧开始。",
+    "仅服装相似且缺少连续证据时不声称已完成身份恢复。",
+    "Phase4初始化时发现第600帧框提示空Mask，固定使用Phase3已验证的该帧5个SAM图像Mask；所有对照实验共享此显式提示安排。"
+  ]
+}

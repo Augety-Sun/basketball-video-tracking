@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "source_video": "1129视频.mp4",
+  "source_sha256": "5a0a5d6c72b78d0b8c74272c4a278bb47b72a689c81322d7894a8be84fc7d727",
+  "frame_index": 0,
+  "image_width": 960,
+  "image_height": 544,
+  "coordinate_format": "xyxy_pixels",
+  "annotation_origin": "assistant_visual_draft",
+  "review_status": "PENDING_USER_REVIEW",
+  "objects": [
+    {"object_id": 1, "bbox": [74,246,145,384], "description": "左侧白色7号球衣"},
+    {"object_id": 2, "bbox": [151,246,196,375], "description": "左侧中间白色球衣、深色花纹短裤"},
+    {"object_id": 3, "bbox": [178,268,224,365], "description": "ID2右后方黑色球衣，部分遮挡"},
+    {"object_id": 4, "bbox": [278,259,346,374], "description": "中间偏左黑色短袖、粉色球鞋"},
+    {"object_id": 5, "bbox": [381,263,446,384], "description": "中间黑色背心、黄色球鞋"},
+    {"object_id": 6, "bbox": [502,245,580,444], "description": "前景白色22号球衣、绿色短裤"},
+    {"object_id": 7, "bbox": [603,278,673,385], "description": "右侧白色球衣、深色短裤"}
+  ],
+  "unresolved_regions": [
+    {"bbox": [0,253,79,363], "reason": "最左侧截断/靠近边线人物，是否参与比赛需人工确认，暂未分配身份"},
+    {"bbox": [111,263,151,361], "reason": "白色7号后方疑似另一人物，严重遮挡，需确认是否新增身份"}
+  ],
+  "notes": [
+    "Object ID为跟踪编号，不等于球衣号码。",
+    "这是待人工核对的初始化草稿，不是人工评估真值。",
+    "全片处理范围不变；单帧目录只用于Phase3首次提示验证。"
+  ]
+}

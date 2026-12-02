@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "initial_pts_offset_seconds": 0.1,
+  "packet_count": 18156,
+  "elapsed_seconds": 0.28590206429362297,
+  "operation": "codec-copy remux; no neural inference or pixel re-encoding",
+  "final_validation": "Full decoded-frame PTS validation is executed separately"
+}

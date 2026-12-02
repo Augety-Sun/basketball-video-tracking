@@ -1,0 +1,26 @@
+# Runtime data and environments
+/envs/
+/.cache/
+/checkpoints/
+/third_party/
+/outputs/
+/logs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
+# Videos and archives
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*

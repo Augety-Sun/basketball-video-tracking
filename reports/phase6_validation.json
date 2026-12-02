@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "frames": 18156,
+  "object_records": 163404,
+  "unique_candidate_ownership": true,
+  "missing_observations_have_no_box": true,
+  "predictions_not_observations": true,
+  "unknown_identities_not_deleted": true,
+  "reprompt_requires_review": true,
+  "state_counts": {
+    "TRACKED": 1317,
+    "LOST": 130239,
+    "UNCERTAIN": 31608,
+    "REASSOCIATED": 28,
+    "OCCLUDED": 212
+  },
+  "evaluation_accuracy": "NOT_MEASURED_NO_HUMAN_GT"
+}

@@ -1,0 +1,112 @@
+{
+  "timestamp": "2026-11-29T10:24:38.542282+08:00",
+  "python": "3.10.22 (main, Oct 29 2026, 20:33:25) [GCC 14.3.0]",
+  "executable": "/workstation2/yh/SAM2/envs/basketball-sam21/bin/python",
+  "platform": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1+cu124",
+  "cuda_runtime": "12.4",
+  "cudnn": 90100,
+  "cuda_available": true,
+  "devices": [
+    {
+      "index": 0,
+      "name": "NVIDIA A800-SXM4-80GB",
+      "capability": [
+        8,
+        0
+      ],
+      "total_memory_bytes": 85095874560,
+      "free_memory_bytes": 84525121536,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.3164045363664627,
+      "peak_allocated_bytes": 9110016
+    },
+    {
+      "index": 1,
+      "name": "NVIDIA A10",
+      "capability": [
+        8,
+        6
+      ],
+      "total_memory_bytes": 23696375808,
+      "free_memory_bytes": 23363256320,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.03360604867339134,
+      "peak_allocated_bytes": 9110016
+    },
+    {
+      "index": 2,
+      "name": "NVIDIA A10",
+      "capability": [
+        8,
+        6
+      ],
+      "total_memory_bytes": 23696375808,
+      "free_memory_bytes": 23363256320,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.02417983114719391,
+      "peak_allocated_bytes": 9110016
+    },
+    {
+      "index": 3,
+      "name": "NVIDIA A10",
+      "capability": [
+        8,
+        6
+      ],
+      "total_memory_bytes": 23696375808,
+      "free_memory_bytes": 23363256320,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.023713581264019012,
+      "peak_allocated_bytes": 9110016
+    },
+    {
+      "index": 4,
+      "name": "NVIDIA A10",
+      "capability": [
+        8,
+        6
+      ],
+      "total_memory_bytes": 23696375808,
+      "free_memory_bytes": 23363256320,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.023668836802244186,
+      "peak_allocated_bytes": 9110016
+    },
+    {
+      "index": 5,
+      "name": "NVIDIA A10",
+      "capability": [
+        8,
+        6
+      ],
+      "total_memory_bytes": 23696375808,
+      "free_memory_bytes": 23363256320,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.023696720600128174,
+      "peak_allocated_bytes": 9110016
+    },
+    {
+      "index": 6,
+      "name": "NVIDIA A10",
+      "capability": [
+        8,
+        6
+      ],
+      "total_memory_bytes": 23696375808,
+      "free_memory_bytes": 23363256320,
+      "bf16_supported": true,
+      "arithmetic_check": "PASS",
+      "elapsed_seconds": 0.026242461055517197,
+      "peak_allocated_bytes": 9110016
+    }
+  ],
+  "status": "PASS"
+}

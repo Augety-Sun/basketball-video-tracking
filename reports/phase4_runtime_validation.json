@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "frames_compared": 61,
+  "object_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "preprocessing_exact": true,
+  "every_mask_bit_identical": true,
+  "cache_frames": 2,
+  "nonconditioning_retention": 32,
+  "elapsed_seconds": 27.465528469532728,
+  "scope": "Official eager loader without eviction vs lazy loader with eviction on actual consecutive source frames; full-video correctness is not GT accuracy."
+}

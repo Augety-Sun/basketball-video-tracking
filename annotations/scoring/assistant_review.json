@@ -1,0 +1,16 @@
+{
+ "reviewer":"assistant_visual_review",
+ "is_human_ground_truth":false,
+ "is_official_score_confirmation":false,
+ "events":[
+  {"event_id":"basket_0001","visual_outcome":"LIKELY_MADE","shot_type":"APPARENT_FREE_THROW","suggested_player_id":7,"evidence":"球穿网下落；上下文白色8号出手，与初始化ID7相符","official_points":null},
+  {"event_id":"basket_0002","visual_outcome":"MISSED_RIM_REBOUND","shot_type":"UNKNOWN","suggested_player_id":null,"evidence":"碰框后向左上弹出，拒绝穿框误报","official_points":null},
+  {"event_id":"basket_0003","visual_outcome":"UNCERTAIN","shot_type":"CLOSE_RANGE","suggested_player_id":null,"evidence":"近篮下球与篮网/手遮挡，需连续片段复核","official_points":null},
+  {"event_id":"basket_0004","visual_outcome":"UNCERTAIN","shot_type":"UNKNOWN","suggested_player_id":null,"evidence":"有篮下球，但穿网过程不够清楚","official_points":null},
+  {"event_id":"basket_0005","visual_outcome":"LIKELY_MADE","shot_type":"APPARENT_FREE_THROW","suggested_player_id":6,"evidence":"白色22号绿色短裤出手，球向下穿网，候选归属ID6","official_points":null},
+  {"event_id":"basket_0006","visual_outcome":"LIKELY_MADE","shot_type":"APPARENT_FREE_THROW","suggested_player_id":1,"evidence":"白色7号出手，球向下穿网，候选归属ID1","official_points":null},
+  {"event_id":"basket_0007","visual_outcome":"LIKELY_MADE","shot_type":"FIELD_GOAL_VALUE_UNRESOLVED","suggested_player_id":null,"evidence":"球穿网下落；出手发生左侧，准确球员及两/三分需复核","official_points":null},
+  {"event_id":"basket_0008","visual_outcome":"UNCERTAIN","shot_type":"UNKNOWN","suggested_player_id":null,"evidence":"篮圈附近反复弹动，延后进球或未进待连续片段复核","official_points":null},
+  {"event_id":"basket_0009","visual_outcome":"LIKELY_MADE","shot_type":"APPARENT_FREE_THROW","suggested_player_id":2,"evidence":"白色21号花纹短裤出手，球穿网下落，候选归属ID2","official_points":null}
+ ]
+}

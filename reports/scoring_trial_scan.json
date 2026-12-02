@@ -1,0 +1,26 @@
+{
+  "status": "PASS_TRIAL_CANDIDATES_ONLY",
+  "source_frames": 18156,
+  "detector_images": 36312,
+  "model": "official RT-DETR R50vd COCO",
+  "scope": "visible primary hoop only; off-camera goals cannot be reconstructed",
+  "raw_detections": 138725,
+  "kept_detections": 44760,
+  "frames_with_detection": 17410,
+  "candidate_events": 9,
+  "confirmed_goals": 0,
+  "personal_points_unavailable": true,
+  "point_rule": {
+    "field_goal": 2,
+    "three_point": 3
+  },
+  "elapsed_seconds": 1450.247084774077,
+  "source_frames_per_second": 12.519245989608995,
+  "peak_cuda_allocated_mib": 1908.92236328125,
+  "note": "No GT precision/recall. No event is automatically confirmed; no scoring for off-camera play.",
+  "constraints": [
+    "Three-point region/homography not calibrated; points remain null until review.",
+    "This preliminary motion tracker is not player Phase6 Kalman/occlusion management.",
+    "Box probability is not a calibrated goal probability."
+  ]
+}

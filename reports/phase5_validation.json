@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "feature_rows": 4454,
+  "dimensions": 1024,
+  "sampled_frames": 1816,
+  "finite_unit_vectors": true,
+  "unique_identity_assignments_per_sample": true,
+  "automatic_gallery_updates_disabled": true,
+  "not_identity_accuracy_evaluation": true
+}

@@ -1,0 +1,274 @@
+{
+  "status": "INFERENCE_PASS_PROVISIONAL_MULTIFRAME_ROSTER",
+  "global_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "unique_roster_size": 9,
+  "total_box_observations": 20,
+  "mask_checks": [
+    {
+      "object_id": 1,
+      "frame_index": 0,
+      "pixels": 4124,
+      "status": "PASS"
+    },
+    {
+      "object_id": 2,
+      "frame_index": 0,
+      "pixels": 2747,
+      "status": "PASS"
+    },
+    {
+      "object_id": 3,
+      "frame_index": 0,
+      "pixels": 1721,
+      "status": "PASS"
+    },
+    {
+      "object_id": 4,
+      "frame_index": 0,
+      "pixels": 2678,
+      "status": "PASS"
+    },
+    {
+      "object_id": 5,
+      "frame_index": 0,
+      "pixels": 2927,
+      "status": "PASS"
+    },
+    {
+      "object_id": 6,
+      "frame_index": 0,
+      "pixels": 7023,
+      "status": "PASS"
+    },
+    {
+      "object_id": 7,
+      "frame_index": 0,
+      "pixels": 2339,
+      "status": "PASS"
+    },
+    {
+      "object_id": 3,
+      "frame_index": 30,
+      "pixels": 1621,
+      "status": "PASS"
+    },
+    {
+      "object_id": 8,
+      "frame_index": 30,
+      "pixels": 1718,
+      "status": "PASS"
+    },
+    {
+      "object_id": 9,
+      "frame_index": 30,
+      "pixels": 2273,
+      "status": "PASS"
+    },
+    {
+      "object_id": 4,
+      "frame_index": 60,
+      "pixels": 1718,
+      "status": "PASS"
+    },
+    {
+      "object_id": 5,
+      "frame_index": 60,
+      "pixels": 2874,
+      "status": "PASS"
+    },
+    {
+      "object_id": 7,
+      "frame_index": 60,
+      "pixels": 2807,
+      "status": "PASS"
+    },
+    {
+      "object_id": 8,
+      "frame_index": 60,
+      "pixels": 1980,
+      "status": "PASS"
+    },
+    {
+      "object_id": 9,
+      "frame_index": 60,
+      "pixels": 3073,
+      "status": "PASS"
+    },
+    {
+      "object_id": 1,
+      "frame_index": 600,
+      "pixels": 6437,
+      "status": "PASS"
+    },
+    {
+      "object_id": 2,
+      "frame_index": 600,
+      "pixels": 3566,
+      "status": "PASS"
+    },
+    {
+      "object_id": 3,
+      "frame_index": 600,
+      "pixels": 1673,
+      "status": "PASS"
+    },
+    {
+      "object_id": 6,
+      "frame_index": 600,
+      "pixels": 5247,
+      "status": "PASS"
+    },
+    {
+      "object_id": 8,
+      "frame_index": 600,
+      "pixels": 2040,
+      "status": "PASS"
+    }
+  ],
+  "video_prompt_checks": [
+    {
+      "frame_index": 0,
+      "object_id": 1,
+      "mask_pixels": 4111,
+      "initial_box_mask_pixels": 4111,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 0,
+      "object_id": 2,
+      "mask_pixels": 2749,
+      "initial_box_mask_pixels": 2749,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 0,
+      "object_id": 3,
+      "mask_pixels": 1713,
+      "initial_box_mask_pixels": 1713,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 0,
+      "object_id": 4,
+      "mask_pixels": 2697,
+      "initial_box_mask_pixels": 2697,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 0,
+      "object_id": 5,
+      "mask_pixels": 2932,
+      "initial_box_mask_pixels": 2932,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 0,
+      "object_id": 6,
+      "mask_pixels": 7053,
+      "initial_box_mask_pixels": 7053,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 0,
+      "object_id": 7,
+      "mask_pixels": 2345,
+      "initial_box_mask_pixels": 2345,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 30,
+      "object_id": 3,
+      "mask_pixels": 1616,
+      "initial_box_mask_pixels": 0,
+      "method": "SAM_image_mask_reprompt_after_empty_video_box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 30,
+      "object_id": 8,
+      "mask_pixels": 1725,
+      "initial_box_mask_pixels": 1725,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 30,
+      "object_id": 9,
+      "mask_pixels": 2297,
+      "initial_box_mask_pixels": 2297,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 60,
+      "object_id": 4,
+      "mask_pixels": 1722,
+      "initial_box_mask_pixels": 0,
+      "method": "SAM_image_mask_reprompt_after_empty_video_box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 60,
+      "object_id": 5,
+      "mask_pixels": 2890,
+      "initial_box_mask_pixels": 2890,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 60,
+      "object_id": 7,
+      "mask_pixels": 2813,
+      "initial_box_mask_pixels": 2813,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 60,
+      "object_id": 8,
+      "mask_pixels": 2001,
+      "initial_box_mask_pixels": 2001,
+      "method": "box",
+      "status": "PASS"
+    },
+    {
+      "frame_index": 60,
+      "object_id": 9,
+      "mask_pixels": 3082,
+      "initial_box_mask_pixels": 3082,
+      "method": "box",
+      "status": "PASS"
+    }
+  ],
+  "video_state_object_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "elapsed_seconds": 8.358103729784489,
+  "peak_allocated_mib": 2229.17822265625,
+  "limitation": "Assistant visual multi-frame roster, no human GT, no DINO or temporal identity evaluation; continuous 61-frame prefix is API validation only, full original video remains production input."
+}

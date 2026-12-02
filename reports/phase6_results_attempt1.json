@@ -1,0 +1,53 @@
+{
+  "status": "PASS_IMPLEMENTATION_REPLAY",
+  "frames": 18156,
+  "identities_retained": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "object_frame_records": 163404,
+  "states": {
+    "TRACKED": 580,
+    "LOST": 133573,
+    "OCCLUDED": 118,
+    "UNCERTAIN": 29126,
+    "REASSOCIATED": 7
+  },
+  "reasons": {
+    "no_trusted_observation": 133573,
+    "mask_missing_possible_occlusion_or_exit": 118,
+    "identity_evidence_or_motion_gate": 230,
+    "possible_duplicate_or_overlap": 28766,
+    "long_gap_requires_reprompt": 129,
+    "appearance_contradiction": 1
+  },
+  "observed_records": 587,
+  "reassociation_events": 7,
+  "overlap_conflict_frames": 9350,
+  "reprompt_request_count": 9,
+  "elapsed_seconds": 2.3396098017692566,
+  "mode": "full-video replay of real E0 masks and Phase5 sampled features; not new SAM propagation or full E3 benchmark",
+  "parameters": {
+    "mahalanobis_gate": 13.82,
+    "reassociation_similarity": 0.88,
+    "margin": 0.07,
+    "evidence_max_age_frames": 20,
+    "reassociation_min_fresh_samples": 2,
+    "prediction_horizon_seconds": 2
+  },
+  "caveats": [
+    "All thresholds heuristic, not GT calibrated.",
+    "OCCLUDED denotes missing mask hypothesis, not confirmed physical occlusion.",
+    "Conservative suppression can lower recall; no GT accuracy improvement claim.",
+    "LOST identities retained permanently, long-gap recovery needs explicit reprompt.",
+    "Bounding-box overlap only detects possible identity conflict; real player overlap can cause false flags.",
+    "No new candidate detection, no predicted masks, no automatic scoring based on replay states."
+  ]
+}

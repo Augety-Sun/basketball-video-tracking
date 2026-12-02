@@ -1,0 +1,15 @@
+{
+  "status": "PASS_TRIAL_OUTPUT_VALIDATION",
+  "decoded_source_detection_records": 18156,
+  "clips": 9,
+  "decoded_clip_frames": 1269,
+  "assistant_reviews": 9,
+  "rule": {
+    "field_goal": 2,
+    "three_point": 3,
+    "free_throw": 1
+  },
+  "officially_confirmed_events": 0,
+  "zero_confirmed_is_not_zero_game_goals": true,
+  "assistant_decisions_rejected_by_scoring_service": true
+}

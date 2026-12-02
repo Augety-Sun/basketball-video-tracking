@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source_video": "1129视频.mp4",
+  "scoring_rule": {
+    "field_goal": 2,
+    "three_point": 3,
+    "free_throw": 1
+  },
+  "active_hoop": {
+    "name": "visible_primary_hoop",
+    "rim_bbox": [
+      476,
+      199,
+      508,
+      206
+    ],
+    "center": [
+      492,
+      202
+    ],
+    "net_bottom_y": 224
+  },
+  "detector_roi": [
+    330,
+    40,
+    560,
+    280
+  ],
+  "ignored_hoop_note": "右侧相邻篮筐不计入该球场事件",
+  "calibration_origin": "assistant visual coordinate inspection of original first frame",
+  "court_homography": null,
+  "three_point_region": null,
+  "automatic_point_value_enabled": false,
+  "scope": "visible primary hoop only; off-camera goals cannot be reconstructed",
+  "review_required": true,
+  "scoring_rule_confirmation": "user confirmed field_goal=2, three_point=3, free_throw=1"
+}

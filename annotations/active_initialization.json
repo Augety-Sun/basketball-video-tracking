@@ -1,0 +1,8 @@
+{
+  "phase": 3,
+  "initialization_file": "annotations/initialization_multiframe.json",
+  "replaces": "annotations/initialization.json",
+  "scope": "full_original_video",
+  "status": "assistant_multiframe_draft_validated_not_human_ground_truth",
+  "identity_count": 9
+}
